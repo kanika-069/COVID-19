@@ -1,6 +1,6 @@
 # COVID-19 India: Pandemic Analytics and Alert Dashboard
 
-**Live dashboard:** https://himanshusingh412.github.io/covid19-india-analytics/
+**Live dashboard:** (https://kanika-069.github.io/COVID-19/)
 
 **Project 15 - Healthcare / Public Health** | B.Tech CSE (2nd year), ABES Engineering College
 **Student:** Kanika Singh | Roll No. 2500320100606 | CSE 21
